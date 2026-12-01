@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🗺️ #30DayMapChallenge 2026 — Geospatial Python & Creative Cartography</h1>
+  <h1>#30DayMapChallenge 2026</h1>
   <p>
     <strong>Reproducible spatial analysis, Earth Observation pipelines, and generative cartography built in Python.</strong>
   </p>
@@ -83,7 +83,6 @@ The collection bridges **empirical Earth Observation modeling** with **creative 
    python day-01-points/script.py
 
 <div align="center">
-  <p>👩‍🚀 <strong>Author</strong><br>
-  <strong>Sara Aharon</strong> — Geospatial Analyst ✧ Earth Observation<br>
+  <p>👩‍🚀 <strong>Author : Sara Aharon</strong><br>
   🌐 Portfolio: <a href="https://saraaharon.github.io">saraaharon.github.io</a></p>
 </div>
