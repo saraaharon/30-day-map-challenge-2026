@@ -27,7 +27,7 @@ from matplotlib.colors import LinearSegmentedColormap, to_rgb
 from PIL import Image
 
 # ----------------------------------------------------------------- CONFIG ---
-GEE_PROJECT = "advance-vector-464019-f8"
+GEE_PROJECT = "YOUR-GEE-CLOUD-PROJECT"
 
 CENTER = (45.6965, 27.1865)      # Focsani center (lat, lon)
 HALF_KM = 12                     # map covers 24 x 24 km
