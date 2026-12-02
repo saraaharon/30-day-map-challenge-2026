@@ -24,7 +24,7 @@ import requests
 from shapely.geometry import LineString, Point, shape
 
 # ----------------------------------------------------------------- config
-GEE_PROJECT = "advance-vector-464019-f8"
+GEE_PROJECT = "YOUR-GEE-CLOUD-PROJECT"
 AUTHOR = "Sara AHARON"
 CRS_RO = 3844  # Stereo 70
 
