@@ -20,7 +20,7 @@ import matplotlib.pyplot as plt
 import imageio.v2 as imageio
 
 # ------------------------------------------------------------------ config
-GEE_PROJECT = "advance-vector-464019-f8"
+GEE_PROJECT = "YOUR-GEE-CLOUD-PROJECT"
 AUTHOR = "Sara AHARON"
 LON0, LON1, LAT0, LAT1 = 20.0, 30.0, 43.5, 48.5      # download / display box
 RES = 240                                            # 15 arc-sec = 240 cells/degree
