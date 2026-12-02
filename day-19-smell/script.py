@@ -27,7 +27,7 @@ from rasterio.io import MemoryFile
 from scipy.ndimage import gaussian_filter, gaussian_filter1d
 
 # ----------------------------------------------------------------- settings
-GEE_PROJECT = "advance-vector-464019-f8"
+GEE_PROJECT = "YOUR-GEE-CLOUD-PROJECT"
 AUTHOR = "Sara AHARON"
 DAY_LINE = f"#30DayMapChallenge | Day 19: Senses: Smell | {AUTHOR}"
 SOURCE_LINE = ("Data: Copernicus CORINE Land Cover 2018, SRTM, FAO GAUL | "
